@@ -99,6 +99,9 @@
     "react": "18.2.0",
     "react-native": "0.73.2",
     "react-native-builder-bob": "^0.20.0",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.6.2",
+    "react-native-svg": "^14.1.0",
     "react-native-webview": "^13.7.1",
     "release-it": "^15.0.0",
     "rimraf": "^5.0.5",
@@ -123,14 +126,6 @@
   "packageManager": "yarn@3.6.1",
   "engines": {
     "node": ">= 18.0.0"
-  },
-  "jest": {
-    "preset": "react-native",
-    "modulePathIgnorePatterns": [
-      "<rootDir>/example/node_modules",
-      "<rootDir>/example76",
-      "<rootDir>/lib/"
-    ]
   },
   "commitlint": {
     "extends": [

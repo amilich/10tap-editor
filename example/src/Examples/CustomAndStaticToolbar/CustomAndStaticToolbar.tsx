@@ -38,7 +38,7 @@ export const CustomAndStaticToolbar = ({
           <TouchableOpacity onPress={navigation.goBack}>
             <Icon name="close" fill="#5F6368" />
           </TouchableOpacity>
-          <TouchableOpacity onPress={onSendClick}>
+          <TouchableOpacity testID="send-button" onPress={onSendClick}>
             <Icon name="send" fill="#5F6368" />
           </TouchableOpacity>
         </View>
@@ -77,13 +77,21 @@ const StaticToolbar = ({ editor }: StaticToolbarProps) => {
   const editorState = useBridgeState(editor);
   return (
     <View style={[exampleStyles.recipientField, exampleStyles.staticToolbar]}>
-      <TouchableOpacity onPress={editor.undo} disabled={!editorState.canUndo}>
+      <TouchableOpacity
+        testID="undo-button"
+        onPress={editor.undo}
+        disabled={!editorState.canUndo}
+      >
         <Icon
           name={'undo'}
           fill={editorState.canUndo ? 'black' : 'lightgray'}
         />
       </TouchableOpacity>
-      <TouchableOpacity onPress={editor.redo} disabled={!editorState.canRedo}>
+      <TouchableOpacity
+        testID="redo-button"
+        onPress={editor.redo}
+        disabled={!editorState.canRedo}
+      >
         <Icon
           name={'redo'}
           fill={editorState.canRedo ? 'black' : 'lightgray'}
